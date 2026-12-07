@@ -4,6 +4,7 @@
 
 - Advanced Fires 1500 electric fireplace
 - Amantii Bespoke R1-2-AP1 and TRD Lumina fireplaces
+- Amberglo Media Wall fireplace
 - AMOS CY-B06ERW oil radiator
 - Andersson GSH heater
 - Arlec 2200W and 2400W panel heaters, CEH243HA ceramic heater
@@ -14,6 +15,7 @@
 - Blumfeldt/Klarstein Cosmic Beam Smart 24 infrared radiant heater
 - Brandon Basics towel warmer
 - Breville AirRounder Plus Connect and AllRounder purifier heaters
+- Bringer BREF450 infrared heater
 - Bonaire HPC5200020 electric heater
 - BVF CP1 heater
 - Caldo Up T fan heater
@@ -278,6 +280,7 @@
 ### Thermostats
 
 - 4-TH quad temperature/humidity smart switch
+- Acmelec AE-T7-D thermostat
 - Alpine Saunas Helsinki sauna controller
 - Arlec PCTH01HA temperature/humidity smart switch
 - Atorch AT4PTW DIN rail thermostat
@@ -495,6 +498,7 @@
 - TMWF02 fan controller
 - Treatlife DS02-F fan switch
 - Treatlife DS03 fan with dimmable light
+- Vantes Fresh Air Display ventilation
 - Varin CFWI50 RGBCW ceiling fan
 - Varin VA-E003 and VA-002 ceiling fans with light
 - Vivohome AirBoost Louver Series register booster fan
@@ -648,7 +652,7 @@
 
 - Asakuki aroma diffuser with light (newer devices seem to require the Dituo config below)
 - Cadance ultrasonic aroma diffuser with light and music playback
-- Calex V2 aroma diffuser
+- Calex V2 and Flame aroma diffusers
 - Delixing KCL-1802A-M aroma diffuser
 - Dituo DT-1522-YN aroma diffuser
 - Etersky aroma diffuser with light
@@ -697,6 +701,7 @@
 - Korex AX-WF306N smart kettle
 - Leoffen LFIM6000 ice cube maker
 - Mowe MW278I induction hob
+- Mowe Slim range hood
 - Recteq RT-700, RT-800 Deck Boss, RT-1250, RT-B380X grills
 - Rohnson R-2858 SmartChef XL soft cooking air fryer
 - Setti+ KT950W smart kettle
@@ -877,6 +882,7 @@ the best option.
 - Mirabella Genio smartplug with USB
 - Moes 3-gang switch
 - Moes 4-gang (quad) switch
+- Moes BAT-80A automatic transfer switch for grid-inverter-battery systems
 - Moes motion sensor smart switch
 - Moes PIR wall switch
 - Moes Star Feather Scene Switches (3 and 4 gang tested)
@@ -964,6 +970,7 @@ of device.
 - Atomi smart color string light
 - Blitzwolf BW-LT31 LED strip
 - Brilliant Smart 22W twin flood lights with motion sensor
+- Brilliant Smart 22629/06 RGB+W garden light controller
 - Brilliant Smart PIR outdoor sensor light switch
 - Brizlabs string lights
 - Calex S45 Clear E27 lightbulb
@@ -1274,6 +1281,7 @@ port and password.
 - Happy Paws CoreBox litter box
 - Homall DE-10115O 90L cat litter box
 - HoneyGuardian S56 pet feeder
+- iHunt V7 cat litter box
 - iLonda L88 fish feeder
 - Imipaw DUW21 WBR3D cat feeder
 - iPettie W5 and FW54 pet feeders
